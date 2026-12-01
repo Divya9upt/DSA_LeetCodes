@@ -3,8 +3,8 @@ class Solution:
 
         from math import gcd
 
-        def lcm(x, y):
-            return (x // gcd(x, y)) * y
+        def lcm(x,y):
+            return (x//gcd(x,y)) * y
 
         ab = lcm(a, b)
         bc = lcm(b, c)
