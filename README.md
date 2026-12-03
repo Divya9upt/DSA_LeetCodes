@@ -36,6 +36,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0561-array-partition](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0704-binary-search) |
 | [1029-two-city-scheduling](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1029-two-city-scheduling) |
+| [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
@@ -61,20 +62,24 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0148-sort-list](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0148-sort-list) |
 | [0561-array-partition](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0561-array-partition) |
 | [1029-two-city-scheduling](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1029-two-city-scheduling) |
+| [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Quicksort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0496-next-greater-element-i) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Stack
 |  |
@@ -197,6 +202,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0561-array-partition) |
+| [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 ## Hungarian Algorithm
 |  |
 | ------- |
