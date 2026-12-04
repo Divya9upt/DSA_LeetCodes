@@ -33,6 +33,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0135-candy](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0135-candy) |
 | [0327-count-of-range-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0327-count-of-range-sum) |
 | [0496-next-greater-element-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0496-next-greater-element-i) |
+| [0506-relative-ranks](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0704-binary-search) |
 | [1029-two-city-scheduling](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1029-two-city-scheduling) |
@@ -60,6 +61,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | ------- |
 | [0075-sort-colors](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0148-sort-list) |
+| [0506-relative-ranks](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0561-array-partition) |
 | [1029-two-city-scheduling](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1029-two-city-scheduling) |
 | [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
@@ -256,4 +258,8 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
