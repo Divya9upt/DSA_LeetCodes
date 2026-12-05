@@ -4,10 +4,8 @@ class Solution:
 
         low = 0
         high = len(letters) - 1
-
         while low <= high:
             mid = (low + high) // 2
-
             if letters[mid] <= target:
                 low = mid + 1
             else:
