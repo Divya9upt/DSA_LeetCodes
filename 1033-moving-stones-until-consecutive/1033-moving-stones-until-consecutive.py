@@ -14,6 +14,4 @@ class Solution:
             minimum = 1
         else:
             minimum = 2
-
         return [minimum, maximum]
-        
