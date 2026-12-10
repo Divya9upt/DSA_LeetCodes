@@ -8,6 +8,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0441-arranging-coins](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0441-arranging-coins) |
+| [1033-moving-stones-until-consecutive](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1033-moving-stones-until-consecutive) |
 | [1137-n-th-tribonacci-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1137-n-th-tribonacci-number) |
 | [1154-day-of-the-year](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1154-day-of-the-year) |
 | [1201-ugly-number-iii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1201-ugly-number-iii) |
@@ -271,4 +272,8 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0506-relative-ranks) |
+## Brainteaser
+|  |
+| ------- |
+| [1033-moving-stones-until-consecutive](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1033-moving-stones-until-consecutive) |
 <!---LeetCode Topics End-->
