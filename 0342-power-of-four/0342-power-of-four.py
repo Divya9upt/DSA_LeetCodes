@@ -1,6 +1,6 @@
 class Solution:
     def isPowerOfFour(self, n: int) -> bool:
-
+#super easy question
         if n <= 0:
             return False
 
