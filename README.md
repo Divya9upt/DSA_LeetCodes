@@ -7,6 +7,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 ## Math
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0342-power-of-four) |
 | [0441-arranging-coins](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0441-arranging-coins) |
 | [1033-moving-stones-until-consecutive](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1033-moving-stones-until-consecutive) |
 | [1137-n-th-tribonacci-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1137-n-th-tribonacci-number) |
@@ -139,6 +140,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0234-palindrome-linked-list) |
+| [0342-power-of-four](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0342-power-of-four) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -276,4 +278,8 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [1033-moving-stones-until-consecutive](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1033-moving-stones-until-consecutive) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0342-power-of-four](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
