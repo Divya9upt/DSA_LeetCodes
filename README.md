@@ -93,6 +93,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0094-binary-tree-inorder-traversal) |
 | [0232-implement-queue-using-stacks](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0496-next-greater-element-i) |
@@ -198,14 +199,17 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0094-binary-tree-inorder-traversal) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0094-binary-tree-inorder-traversal) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0094-binary-tree-inorder-traversal) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Memoization
 |  |
