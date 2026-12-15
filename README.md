@@ -45,6 +45,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Backtracking
@@ -206,6 +207,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0094-binary-tree-inorder-traversal) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0129-sum-root-to-leaf-numbers) |
+| [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -286,4 +288,12 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0342-power-of-four) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
