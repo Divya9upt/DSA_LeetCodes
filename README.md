@@ -8,6 +8,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0342-power-of-four) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0357-count-numbers-with-unique-digits) |
 | [0441-arranging-coins](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0441-arranging-coins) |
 | [1033-moving-stones-until-consecutive](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1033-moving-stones-until-consecutive) |
 | [1137-n-th-tribonacci-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1137-n-th-tribonacci-number) |
@@ -52,6 +53,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0039-combination-sum) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0357-count-numbers-with-unique-digits) |
 ## Two Pointers
 |  |
 | ------- |
@@ -157,6 +159,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0055-jump-game) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0357-count-numbers-with-unique-digits) |
 | [1137-n-th-tribonacci-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1137-n-th-tribonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
