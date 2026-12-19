@@ -47,6 +47,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -65,6 +66,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0234-palindrome-linked-list](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0234-palindrome-linked-list) |
 | [0680-valid-palindrome-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0680-valid-palindrome-ii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -112,6 +114,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0680-valid-palindrome-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0680-valid-palindrome-ii) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1154-day-of-the-year](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1154-day-of-the-year) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Counting
