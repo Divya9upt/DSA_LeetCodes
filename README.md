@@ -115,6 +115,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0680-valid-palindrome-ii) |
+| [0796-rotate-string](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0796-rotate-string) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1154-day-of-the-year](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1154-day-of-the-year) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -128,6 +129,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0796-rotate-string) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Z Algorithm
 |  |
