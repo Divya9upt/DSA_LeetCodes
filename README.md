@@ -28,6 +28,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0680-valid-palindrome-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0680-valid-palindrome-ii) |
 | [1029-two-city-scheduling](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1029-two-city-scheduling) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Array
 |  |
@@ -80,6 +81,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
@@ -99,6 +101,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -123,10 +126,12 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0884-uncommon-words-from-two-sentences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
