@@ -10,6 +10,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0342-power-of-four](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0357-count-numbers-with-unique-digits) |
+| [0398-random-pick-index](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0398-random-pick-index) |
 | [0441-arranging-coins](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0441-arranging-coins) |
 | [1033-moving-stones-until-consecutive](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1033-moving-stones-until-consecutive) |
 | [1137-n-th-tribonacci-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1137-n-th-tribonacci-number) |
@@ -92,6 +93,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 ## Hash Table
 |  |
 | ------- |
+| [0398-random-pick-index](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0398-random-pick-index) |
 | [0496-next-greater-element-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0496-next-greater-element-i) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
@@ -309,4 +311,12 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0398-random-pick-index) |
+## Randomized
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
