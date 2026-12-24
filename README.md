@@ -7,6 +7,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0062-unique-paths) |
 | [0342-power-of-four](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0357-count-numbers-with-unique-digits) |
@@ -175,6 +176,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0062-unique-paths) |
 | [0343-integer-break](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0357-count-numbers-with-unique-digits) |
 | [1137-n-th-tribonacci-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1137-n-th-tribonacci-number) |
@@ -267,6 +269,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
