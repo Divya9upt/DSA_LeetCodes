@@ -13,6 +13,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0357-count-numbers-with-unique-digits](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0357-count-numbers-with-unique-digits) |
 | [0398-random-pick-index](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0398-random-pick-index) |
 | [0441-arranging-coins](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0441-arranging-coins) |
+| [0672-bulb-switcher-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0672-bulb-switcher-ii) |
 | [1033-moving-stones-until-consecutive](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1033-moving-stones-until-consecutive) |
 | [1137-n-th-tribonacci-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1137-n-th-tribonacci-number) |
 | [1154-day-of-the-year](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1154-day-of-the-year) |
@@ -229,6 +230,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0094-binary-tree-inorder-traversal) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
@@ -311,9 +313,11 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
