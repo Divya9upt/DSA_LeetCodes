@@ -56,6 +56,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [2104-sum-of-subarray-ranges](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2104-sum-of-subarray-ranges) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3842-toggle-light-bulbs](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -331,4 +334,8 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0398-random-pick-index](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0398-random-pick-index) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
