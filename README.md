@@ -27,6 +27,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0055-jump-game](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0135-candy) |
 | [0561-array-partition](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0680-valid-palindrome-ii) |
 | [1029-two-city-scheduling](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1029-two-city-scheduling) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -44,6 +45,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0496-next-greater-element-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1029-two-city-scheduling](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1029-two-city-scheduling) |
