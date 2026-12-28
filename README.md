@@ -59,6 +59,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3842-toggle-light-bulbs](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
@@ -192,6 +193,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
