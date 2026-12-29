@@ -8,7 +8,6 @@ class Solution:
             if nums[mid] == target:
                 return mid
             
-            # Left half is sorted
             if nums[left] <= nums[mid]:
                 if nums[left] <= target < nums[mid]:
                     right = mid - 1
