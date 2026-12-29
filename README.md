@@ -37,6 +37,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0039-combination-sum) |
 | [0055-jump-game](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0075-sort-colors) |
@@ -197,6 +198,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0033-search-in-rotated-sorted-array) |
 | [0327-count-of-range-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0327-count-of-range-sum) |
 | [0441-arranging-coins](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0704-binary-search) |
