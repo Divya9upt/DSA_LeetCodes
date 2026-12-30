@@ -56,6 +56,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2104-sum-of-subarray-ranges) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -109,6 +110,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [1122-relative-sort-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3842-toggle-light-bulbs) |
 ## Stack
@@ -133,6 +135,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 | [0884-uncommon-words-from-two-sentences](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1154-day-of-the-year](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1154-day-of-the-year) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -140,6 +143,7 @@ A collection of my leetcode solutions and dsa practice. i'm documenting my learn
 |  |
 | ------- |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/0884-uncommon-words-from-two-sentences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divya9upt/DSA_LeetCodes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
